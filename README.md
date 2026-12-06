@@ -28,6 +28,10 @@ This repository hosts Inkoria's **installers and automatic updates**. The source
 
 To use the AI features, open **Settings → AI providers** and either run [Ollama](https://ollama.com) locally (free and private) or add an API key for OpenRouter, NVIDIA NIM or Claude.
 
+## User manual
+
+The **[Inkoria User Manual (PDF)](manual/Inkoria-User-Manual.pdf)** walks through every feature with annotated screenshots: installing, writing, the AI tools, the story bible, the Story Wizard, settings and troubleshooting. 78 pages, for version 0.7.1.
+
 ## What it does
 
 ### AI that edits like an editor, not a ghostwriter
