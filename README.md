@@ -1,28 +1,30 @@
 <div align="center">
 
-<img src="images/icon.png" width="96" alt="Inkweaver logo">
+<img src="images/icon.png" width="96" alt="Inkoria logo">
 
-# Inkweaver
+# Inkoria
+
+*Formerly known as Inkweaver. Installed copies of Inkweaver update to Inkoria automatically, and your projects, settings and keys come with you.*
 
 **A desktop novel-writing studio: a manuscript at the centre, a story bible around it, and an AI that has actually read your book.**
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20installer-8b7bd8?style=for-the-badge)](https://github.com/magicmax257-AI/inkweaver-releases/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20installer-8b7bd8?style=for-the-badge)](https://github.com/magicmax257-AI/inkoria-releases/releases/latest)
 
-![Latest release](https://img.shields.io/github/v/release/magicmax257-AI/inkweaver-releases?label=latest&color=8b7bd8)
+![Latest release](https://img.shields.io/github/v/release/magicmax257-AI/inkoria-releases?label=latest&color=8b7bd8)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-4a4a6a)
 ![AI](https://img.shields.io/badge/AI-Ollama%20·%20OpenRouter%20·%20NVIDIA%20·%20Claude-e0a458)
 
-<img src="images/write.png" alt="Inkweaver's Write view" width="100%">
+<img src="images/write.png" alt="Inkoria's Write view" width="100%">
 
 </div>
 
-This repository hosts Inkweaver's **installers and automatic updates**. The source code is private.
+This repository hosts Inkoria's **installers and automatic updates**. The source code is private.
 
 ## Download and install
 
-1. Open the [**latest release**](https://github.com/magicmax257-AI/inkweaver-releases/releases/latest) and download **`Inkweaver-Setup-x.y.z.exe`**.
+1. Open the [**latest release**](https://github.com/magicmax257-AI/inkoria-releases/releases/latest) and download **`Inkoria-Setup-x.y.z.exe`**.
 2. Run it. The installer isn't code-signed yet, so Windows SmartScreen may warn you. Click **More info → Run anyway**.
-3. That's it. Inkweaver **updates itself**: new versions download in the background, then you choose *Restart now* or *Later*.
+3. That's it. Inkoria **updates itself**: new versions download in the background, then you choose *Restart now* or *Later*.
 
 To use the AI features, open **Settings → AI providers** and either run [Ollama](https://ollama.com) locally (free and private) or add an API key for OpenRouter, NVIDIA NIM or Claude.
 
@@ -61,15 +63,15 @@ The **Story Wizard** takes you from an idea (or none) through story type, AI ide
 
 ## About the author
 
-Inkweaver is built by **Max**, a cybersecurity consultant and technician (ethical-hacking exams, Microsoft Windows and Linux certifications, CompTIA Network+ and Security+) who builds network infrastructure, security software and AI automation for businesses.
+Inkoria is built by **Max**, a cybersecurity consultant and technician (ethical-hacking exams, Microsoft Windows and Linux certifications, CompTIA Network+ and Security+) who builds network infrastructure, security software and AI automation for businesses.
 
-Max writes **cyber thrillers in which nothing is fictionalised**: every tool and technique in the books exists in the real world, to show what real technology can do in the wrong hands. Inkweaver is the tool Max built to keep those stories consistent.
+Max writes **cyber thrillers in which nothing is fictionalised**: every tool and technique in the books exists in the real world, to show what real technology can do in the wrong hands. Inkoria is the tool Max built to keep those stories consistent.
 
 📚 *The first novel is about to be published. Stay tuned.*
 
 ## Version history
 
-Each [release](https://github.com/magicmax257-AI/inkweaver-releases/releases) lists its changes, and the full history is in the app under **Changelog** (bottom of the left pane).
+Each [release](https://github.com/magicmax257-AI/inkoria-releases/releases) lists its changes, and the full history is in the app under **Changelog** (bottom of the left pane).
 
 ---
 
